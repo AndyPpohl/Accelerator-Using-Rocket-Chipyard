@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1.1 (64-bit)
+# SW Build 6233196 on Thu Sep 11 21:27:11 MDT 2025
+# IP Build 6232796 on Fri Sep 12 01:46:16 MDT 2025
+# SharedData Build 6233195 on Thu Sep 11 17:56:43 MDT 2025
+# Start of session at: Mon Oct 20 13:50:05 2025
+# Process ID         : 514294
+# Current directory  : /home/andy/chipyard/fpga
+# Command line       : vivado
+# Log file           : /home/andy/chipyard/fpga/vivado.log
+# Journal file       : /home/andy/chipyard/fpga/vivado.jou
+# Running On         : PISSERDICKIII
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.3 LTS
+# Processor Detail   : AMD Ryzen 7 7730U with Radeon Graphics
+# CPU Frequency      : 1996.202 MHz
+# CPU Physical cores : 3
+# CPU Logical cores  : 6
+# Host memory        : 12543 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 16838 MB
+# Available Virtual  : 10356 MB
+#-----------------------------------------------------------
+start_gui

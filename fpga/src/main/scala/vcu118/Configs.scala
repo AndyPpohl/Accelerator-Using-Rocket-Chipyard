@@ -60,6 +60,35 @@ class WithVCU118Tweaks extends Config(
   new freechips.rocketchip.subsystem.WithNMemoryChannels(1)
 )
 
+class LeanGemminiVCU118Config extends Config(
+  new WithVCU118Tweaks ++
+  new freechips.rocketchip.rocket.WithoutFPU ++
+  new freechips.rocketchip.rocket.WithNoBtb ++
+  new freechips.rocketchip.rocket.WithoutMulDiv ++
+
+  new freechips.rocketchip.rocket.WithL1ICacheSets(4) ++
+  new freechips.rocketchip.rocket.WithL1DCacheSets(4) ++
+  new freechips.rocketchip.rocket.WithL1ICacheWays(2) ++
+  new freechips.rocketchip.rocket.WithL1DCacheWays(2) ++
+
+  //new freechips.rocketchip.rocket.WithNSmallCores(1) ++
+
+  new gemmini.DefaultGemminiConfig ++
+  new chipyard.config.WithBroadcastManager ++ // no l2
+  new freechips.rocketchip.subsystem.WithoutTLMonitors ++
+  new chipyard.RocketConfig)
+
+
+
+
+//new configuration for using gemminni?
+class GemminiVCU118Config extends Config(
+  new WithVCU118Tweaks ++
+  new gemmini.DefaultGemminiConfig ++
+  new chipyard.RocketConfig
+)
+
+
 class RocketVCU118Config extends Config(
   new WithVCU118Tweaks ++
   new chipyard.RocketConfig

@@ -29,6 +29,19 @@ class WithArtyTweaks extends Config(
   new testchipip.soc.WithNoScratchpads
 )
 
+class TinyRocketGemminiArtyConfig extends Config(
+  new WithArtyTweaks ++
+  new gemmini.DefaultGemminiConfig ++
+  new freechips.rocketchip.rocket.WithNBreakpoints(2) ++
+  new chipyard.TinyRocketConfig
+)
+
+class RocketGemminiArtyConfig extends Config(
+  new WithArtyTweaks ++
+  new gemmini.DefaultGemminiConfig ++
+  new chipyard.RocketConfig
+)
+
 class TinyRocketArtyConfig extends Config(
   new WithArtyTweaks ++
   new freechips.rocketchip.rocket.WithNBreakpoints(2) ++
